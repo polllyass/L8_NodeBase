@@ -1,0 +1,16 @@
+{
+  "name": "l8_nodebase",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon index.js",
+    "build": "nodemon --env-file=.env.production index.js",
+    "deploy": "nodemon --env-file=.env.domain index.js",
+    "dev": "nodemon --env-file=.env.development index.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^17.2.3"
+  }
+}
